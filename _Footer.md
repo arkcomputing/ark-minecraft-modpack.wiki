@@ -1,0 +1,1 @@
+Have a mod suggestion for the server? [Click here to submit a suggestion](https://cloud.darthnall.com/index.php/apps/forms/s/bynYyAmfxqDmF4eoyJCHKpz4)
