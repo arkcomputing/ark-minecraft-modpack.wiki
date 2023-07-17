@@ -1,7 +1,7 @@
 ![Image of Ark Computing's official logo over a black background, stretched across the top of the page.](https://i.imgur.com/nRug88g.png)
 # Contents
 
-## New around here? Click one of the links below...
+## New around here?
 
 - [I'm new to Minecraft!](https://arkcomputing.net/ "Link to instructions on installing Minecraft")
 
