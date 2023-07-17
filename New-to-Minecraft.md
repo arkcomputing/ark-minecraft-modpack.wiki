@@ -37,7 +37,7 @@ To play Minecraft, you must purchase a copy from either the official Minecraft w
 **IMPORTANT: If you would like to play on the Ark Computing Minecraft server, you must purchase a copy of Minecraft Java edition. Additionally, Ark Computing LLC does not condone software piracy. As a result, illegitimate copies of Minecraft will not be able to connect to the Ark Computing Minecraft server.**
 
 
-### Currently supported platforms:
+### Currently supported platforms
 (Platforms in bold are compatible with Minecraft Java edition, and can join the Ark Computing Minecraft server)
 
 - **Windows**
@@ -52,7 +52,7 @@ To play Minecraft, you must purchase a copy from either the official Minecraft w
 
 ## Ready to join the server?
 
-### Make sure you fulfill the following requirements:
+### Make sure you fulfill the following requirements
 
 - You have a machine running Windows, MacOS, or a Java edition compatible Linux distro.
 - You own a legitimate **Java** edition copy of Minecraft.
