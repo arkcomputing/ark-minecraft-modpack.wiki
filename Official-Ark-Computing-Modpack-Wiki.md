@@ -1,9 +1,5 @@
 ![Image of Ark Computing's official logo over a black background, stretched across the top of the page.](https://i.imgur.com/nRug88g.png)
-# Official Ark Computing Modpack wiki
-
-Have a mod suggestion for the server? [Click here to submit a suggestion](https://cloud.darthnall.com/index.php/apps/forms/s/bynYyAmfxqDmF4eoyJCHKpz4)
-
-# Content sections
+# Contents
 
 ## New around here? Click one of the links below...
 
