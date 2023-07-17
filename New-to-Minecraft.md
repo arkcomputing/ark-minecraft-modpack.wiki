@@ -32,7 +32,7 @@ This version of the game is incompatible with the Ark Computing Minecraft server
 ## How to play Minecraft
 
 
-To play Minecraft, you must purchase a copy from either the official Minecraft website, or the app-store for the platform you wish to play Minecraft on.
+To play Minecraft, you must purchase a copy from either the official Minecraft website, or the app-store for the platform you wish to play Minecraft on. The installers will guide you the rest of the way after you download the game.
 
 **IMPORTANT: If you would like to play on the Ark Computing Minecraft server, you must purchase a copy of Minecraft Java edition. Additionally, Ark Computing LLC does not condone software piracy. As a result, illegitimate copies of Minecraft will not be able to connect to the Ark Computing Minecraft server.**
 
