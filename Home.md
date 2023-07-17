@@ -3,7 +3,7 @@
 
 ## New around here?
 
-- [I'm new to Minecraft!](https://arkcomputing.net/ "Link to instructions on installing Minecraft")
+- [I'm new to Minecraft!](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/New-to-Minecraft "Link to instructions on installing Minecraft")
 
 - [I'm new to modded Minecraft!](https://arkcomputing.net/ "Link to modded Minecraft explanation")
 
