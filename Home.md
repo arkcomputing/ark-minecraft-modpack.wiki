@@ -13,8 +13,8 @@
 
 ## Ready to get started?
 
-- [How to install the Ark Computing modpack via **CurseForge** launcher "Link to CurseForge installation instructions"](https://arkcomputing.net/) (*recommended*)
+- [How to install the Ark Computing modpack via **CurseForge** launcher](https://arkcomputing.net/ "Link to CurseForge installation instructions") (*recommended*)
 
-- [How to install the Ark Computing modpack via **Official Minecraft (Microsoft/Mojang)** launcher "Link to Official Minecraft launcher installation instructions"](https://arkcomputing.net/)
+- [How to install the Ark Computing modpack via **Official Minecraft (Microsoft/Mojang)** launcher](https://arkcomputing.net/ "Link to Official Minecraft launcher installation instructions")
 
-- [How to install the Ark Computing modpack via **MultiMC** launcher "Link to MultiMC installation instructions"](https://arkcomputing.net/)
+- [How to install the Ark Computing modpack via **MultiMC** launcher](https://arkcomputing.net/ "Link to MultiMC installation instructions")
