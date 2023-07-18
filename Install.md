@@ -2,7 +2,7 @@
 
 
 
-## I already have the CurseForge launcher installed on my machine
+### I already have the CurseForge launcher installed on my machine
 
 
 1. Navigate to the [Ark Computing CurseForge](https://www.curseforge.com/minecraft/modpacks/ark-computing) page.
@@ -25,7 +25,7 @@
 
 
 
-## I do _not_ already have the CurseForge launcher installed on my machine
+### I do _not_ already have the CurseForge launcher installed on my machine
 
 
 1. Navigate to the [Ark Computing CurseForge](https://www.curseforge.com/minecraft/modpacks/ark-computing) page.
