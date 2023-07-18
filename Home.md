@@ -1,5 +1,53 @@
 ![Image of Ark Computing's official logo over a black background, stretched across the top of the page.](https://i.imgur.com/nRug88g.png)
+# Resources
+
+
+## Modpack information
+
+Current modpack version: _**0.1**_
+
+Current Minecraft version(s) compatible with modpack: _**1.19.2**_
+
+
+### Developer contact
+
+- [Create an issue on GitHub](https://github.com/Ark-Computing/ark-minecraft-modpack/issues) (_best way to get an issue fixed_)
+- [Email us](mailto:arkcomputingdev.evoke261@passmail.net)
+- [Ping @Developer on Discord](https://discord.gg/BWj9yNp6gw)
+
+
+## Server information
+
+
+### Official IP Address: mc.arkcomputing.net
+
+> NOTE: The official Ark Computing server should already be in your server list when you open the modpack.
+
+### Server version: _1.0_
+
+> If there is sufficient demand, we will publish the server files for this modpack.
+
+
+## Ark Computing information
+
+
+### Who is Ark Computing?
+
+[Ark Computing](https://arkcomputing.net/ "Official Ark Computing website") is a brand owned by Ark Computing LLC. [Ark Computing LLC](https://arkcomputing.net/pages/about-us "About section on the official Ark Computing website") is a custom PC-builder and merchant based in Houston, TX.
+
+Founded by Mark from Ark in October 2022, Mark found commercial success using his then-personal, now business, [TikTok](https://www.tiktok.com/@arkcomputing) account to promote his company. As of 2023, Mark has opened an [Ark Computing Discord server](https://discord.gg/BWj9yNp6gw), an Ark Computing Minecraft server, and regularly livestreams via his TikTok and [Kick](https://kick.com/arkcomputing) accounts.
+
+### Ark Computing links
+
+- [Website](https://arkcomputing.net/)
+- [TikTok](https://www.tiktok.com/@arkcomputing)
+- [Kick](https://kick.com/arkcomputing)
+- [Discord](https://discord.gg/BWj9yNp6gw)
+
+
+
 # Contents
+
 
 ## New around here?
 
@@ -11,7 +59,9 @@
 
 - [I want a free PC!](https://arkcomputing.net/ "Link to giveaway information") (WIP)
 
+
 ## Which mods are in the pack?
+
 
 ### [Easier to navigate modlist](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Modlist "Link to navigable modlist")
 
