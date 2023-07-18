@@ -1,4 +1,4 @@
-# New to Minecraft? You're in the right place
+# I've never heard of Minecraft
 <br>
 
 ## What is Minecraft?
@@ -59,4 +59,4 @@ To play Minecraft, you must purchase a copy from either the official Minecraft w
 
 Next, follow the link below to get started.
 
-[How to install the Ark Computing modpack](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki#ready-to-get-started)
+[How to install the Ark Computing modpack](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Install#curseforge-launcher)
