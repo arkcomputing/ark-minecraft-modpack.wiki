@@ -32,6 +32,8 @@
 
 1. Click the "Get CurseForge App" button at the top right of the page to download the launcher.
 
+    ![Orange "Get CurseForge App" Button](https://i.imgur.com/rlXtipn.png)
+
 1. After the download is complete, install and run the launcher.
 
 1. Return to the Ark Computing CurseForge page on your browser, then click the "Install" button.
