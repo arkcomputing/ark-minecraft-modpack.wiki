@@ -5,15 +5,15 @@
 
 - [I'm new to Minecraft!](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/New-to-Minecraft "Link to instructions on installing Minecraft")
 
-- [I'm new to modded Minecraft!](https://arkcomputing.net/ "Link to modded Minecraft explanation")
+- [I'm new to modded Minecraft!](https://arkcomputing.net/ "Link to modded Minecraft explanation") (WIP)
 
-- [I want to help!](https://arkcomputing.net/ "Link to contribution portal")
+- [I want to help!](https://arkcomputing.net/ "Link to contribution portal") (WIP)
 
-- [I want a free PC!](https://arkcomputing.net/ "Link to giveaway information")
+- [I want a free PC!](https://arkcomputing.net/ "Link to giveaway information") (WIP)
 
 ## Which mods are in the pack?
 
-### [Easier to navigate modlist](https://arkcomputing.net/ "Link to navigable modlist")
+### [Easier to navigate modlist](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Modlist "Link to navigable modlist")
 
 <details>
 <summary>Full modlist</summary>
@@ -65,8 +65,8 @@
 
 ## Ready to get started?
 
-- [How to install the Ark Computing modpack via **CurseForge** launcher](https://arkcomputing.net/ "Link to CurseForge installation instructions") (*recommended*)
+- [How to install the Ark Computing modpack via **CurseForge** launcher](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Install#curseforge-launcher "Link to CurseForge installation instructions") (*recommended*)
 
-- [How to install the Ark Computing modpack via **Official Minecraft (Microsoft/Mojang)** launcher](https://arkcomputing.net/ "Link to Official Minecraft launcher installation instructions")
+- [How to install the Ark Computing modpack via **Official Minecraft (Microsoft/Mojang)** launcher](https://arkcomputing.net/ "Link to Official Minecraft launcher installation instructions") (WIP)
 
-- [How to install the Ark Computing modpack via **MultiMC** launcher](https://arkcomputing.net/ "Link to MultiMC installation instructions")
+- [How to install the Ark Computing modpack via **MultiMC** launcher](https://arkcomputing.net/ "Link to MultiMC installation instructions") (WIP)
