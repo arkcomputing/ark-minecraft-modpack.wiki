@@ -1,6 +1,3 @@
-# I've never heard of Minecraft
-<br>
-
 ## What is Minecraft?
 
 *[Minecraft](https://www.minecraft.net/en-us "Official Minecraft website")* is an open-world sandbox video game developed by Mojang Studios and published by Microsoft.
