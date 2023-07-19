@@ -1,6 +1,8 @@
 ## CurseForge Launcher
 
+### Installation video
 
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/ga5064j2yxQ/0.jpg)](http://www.youtube.com/watch?v=ga5064j2yxQ "Video Title")
 
 ### I already have the CurseForge launcher installed on my machine
 
