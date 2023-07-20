@@ -10,6 +10,9 @@
 *   [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
 *   [Citadel (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/citadel)
 *   [FTB Library (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+*   [Placebo (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/placebo)
+*   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
+
 
 ### Exploration/Structures
 
@@ -34,10 +37,18 @@
 *   [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 *   [JourneyMap (by techbrew)](https://www.curseforge.com/minecraft/mc-mods/journeymap)
 *   [Just Enough Items (JEI) (by mezz)](https://www.curseforge.com/minecraft/mc-mods/jei)
+*   [Nature's Compass (by Chaosyr)](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
+*   [Neat (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/neat)
+*   [NetherPortalFix (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/netherportalfix)
+*   [Quark (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark)
+*   [Quark Oddities (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)
 
 ### Tech
 
 *   [CC: Tweaked (by SquidDev)](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
+
+### Optimization
+
 
 ### Utility
 
