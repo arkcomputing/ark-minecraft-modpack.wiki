@@ -1,10 +1,53 @@
 # Modlist
 
-## Navigable modlist
+## Categorized modlist
 
-TODO
+### API/Libraries
 
-## Full modlist
+*   [Architectury API (Fabric/Forge) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+*   [AutoRegLib (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/autoreglib)
+*   [Balm (Forge Edition) (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
+*   [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
+*   [Citadel (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/citadel)
+*   [FTB Library (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+
+### Exploration/Structures
+
+*   [Lootr (Forge) (by Noobanidus)](https://www.curseforge.com/minecraft/mc-mods/lootr)
+
+### Food
+
+*   [Farmer's Delight (by vectorwing)](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
+
+### Magic
+
+*   [Apotheosis (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
+
+### Mobs
+
+*   [Alex's Mobs (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+
+### Quality-of-life
+
+*   [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps)
+*   [Comforts (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/comforts)
+*   [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
+*   [JourneyMap (by techbrew)](https://www.curseforge.com/minecraft/mc-mods/journeymap)
+*   [Just Enough Items (JEI) (by mezz)](https://www.curseforge.com/minecraft/mc-mods/jei)
+
+### Tech
+
+*   [CC: Tweaked (by SquidDev)](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
+
+### Utility
+
+*   [Entity Culling Fabric/Forge (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+*   [FTB Chunks (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
+*   [FTB Essentials (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials-forge)
+*   [FTB Ranks (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge)
+*   [FTB Teams (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)
+
+# Full modlist
 
 *   [Alex's Mobs (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 *   [Apotheosis (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
