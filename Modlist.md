@@ -2,21 +2,15 @@
 
 ## Categorized modlist
 
-### API/Libraries
-
-*   [Architectury API (Fabric/Forge) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
-*   [AutoRegLib (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/autoreglib)
-*   [Balm (Forge Edition) (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
-*   [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
-*   [Citadel (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/citadel)
-*   [FTB Library (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
-*   [Placebo (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/placebo)
-*   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
-
-
 ### Exploration/Structures
 
 *   [Lootr (Forge) (by Noobanidus)](https://www.curseforge.com/minecraft/mc-mods/lootr)
+*   [YUNG's Better Desert Temples (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples)
+*   [YUNG's Better Dungeons (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons)
+*   [YUNG's Better Mineshafts (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
+*   [YUNG's Better Strongholds (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds)
+*   [YUNG's Bridges (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges)
+*   [YUNG's Extras (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-extras)
 
 ### Food
 
@@ -30,6 +24,12 @@
 
 *   [Alex's Mobs (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 
+### Optimization
+
+*   [Oculus (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/oculus)
+*   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
+*   [spark (by Iucko)](https://www.curseforge.com/minecraft/mc-mods/spark)
+
 ### Quality-of-life
 
 *   [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps)
@@ -42,13 +42,11 @@
 *   [NetherPortalFix (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/netherportalfix)
 *   [Quark (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark)
 *   [Quark Oddities (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)
+*   [Sophisticated Backpacks (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks)
 
 ### Tech
 
 *   [CC: Tweaked (by SquidDev)](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
-
-### Optimization
-
 
 ### Utility
 
@@ -57,6 +55,21 @@
 *   [FTB Essentials (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials-forge)
 *   [FTB Ranks (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge)
 *   [FTB Teams (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)
+*   [WorldEdit (by sk89q)](https://www.curseforge.com/minecraft/mc-mods/worldedit)
+*   [Yet Another World Protector (by z0rdak)](https://www.curseforge.com/minecraft/mc-mods/yawp)
+
+### API/Libraries
+
+*   [Architectury API (Fabric/Forge) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+*   [AutoRegLib (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/autoreglib)
+*   [Balm (Forge Edition) (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
+*   [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
+*   [Citadel (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/citadel)
+*   [FTB Library (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+*   [Placebo (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/placebo)
+*   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
+*   [Sophisticated Core (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core)
+*   [YUNG's API (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-api)
 
 # Full modlist
 
