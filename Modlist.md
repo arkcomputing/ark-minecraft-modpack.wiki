@@ -1,8 +1,8 @@
 # Categorized
 
-## Adventure
+## ⚔️ Adventure
 
-### Structures
+### 🏰 Structures
 *   [YUNG's Better Desert Temples (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples)
 *   [YUNG's Better Dungeons (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons)
 *   [YUNG's Better Mineshafts (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
@@ -10,72 +10,72 @@
 *   [YUNG's Bridges (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges)
 *   [YUNG's Extras (Forge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-extras)
 
-### Loot
+### 💰 Loot
 
 *   [Lootr (Forge) (by Noobanidus)](https://www.curseforge.com/minecraft/mc-mods/lootr)
 
-## Food
+## 🌽 Food
 
 *   [Farmer's Delight (by vectorwing)](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 
-## Magic
+## 🧚 Magic
 
 *   [Apotheosis (by Shadows\_of\_Fire)](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 
-## Mobs
+## 🐑 Mobs
 
 *   [Alex's Mobs (by sbom\_xela)](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 
-## Optimization
+## 👨‍💻 Optimization
 
-### Entity Management
+### 💾 Entity Management
 
 *   [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps)
 *   [Entity Culling Fabric/Forge (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling)
 
-### Hardware
+### 🖥️ Hardware
 
 *   [Oculus (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/oculus)
 *   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
 *   [spark (by Iucko)](https://www.curseforge.com/minecraft/mc-mods/spark)
 
-## Quality-of-life
+## 😩 Quality-of-life
 
-### Bugfix
+### 🪳 Bugfix
 
 *   [NetherPortalFix (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/netherportalfix)
 
-### Inventory Management
+### 👜 Inventory Management
 
 *   [Sophisticated Backpacks (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks)
 
-### Time-savers
+### 🕙 Time-savers
 
 *   [Comforts (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/comforts)
 
-### Navigation
+### 🧭 Navigation
 
 *   [JourneyMap (by techbrew)](https://www.curseforge.com/minecraft/mc-mods/journeymap)
 *   [Nature's Compass (by Chaosyr)](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
 
-### Quark
+### 😼 Quark
 
 *   [Quark (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark)
 *   [Quark Oddities (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/quark-oddities)
 
-### UI
+### 💻 UI
 
 *   [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 *   [Just Enough Items (JEI) (by mezz)](https://www.curseforge.com/minecraft/mc-mods/jei)
 *   [Neat (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/neat)
 
-## Tech
+## ⚙️ Tech
 
 *   [CC: Tweaked (by SquidDev)](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
 
-## Utility
+## 🛠️ Utility
 
-### Server Management
+### 🔨 Server Management
 
 *   [FTB Chunks (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 *   [FTB Essentials (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials-forge)
@@ -84,7 +84,7 @@
 *   [WorldEdit (by sk89q)](https://www.curseforge.com/minecraft/mc-mods/worldedit)
 *   [Yet Another World Protector (by z0rdak)](https://www.curseforge.com/minecraft/mc-mods/yawp)
 
-## API/Libraries
+## 📚 API/Libraries
 
 *   [Architectury API (Fabric/Forge) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 *   [AutoRegLib (by Vazkii)](https://www.curseforge.com/minecraft/mc-mods/autoreglib)
