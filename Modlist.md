@@ -26,13 +26,13 @@
 
 ### Optimization
 
+*   [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps)
 *   [Oculus (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/oculus)
 *   [Rubidium (by Asek3)](https://www.curseforge.com/minecraft/mc-mods/rubidium)
 *   [spark (by Iucko)](https://www.curseforge.com/minecraft/mc-mods/spark)
 
 ### Quality-of-life
 
-*   [Clumps (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/clumps)
 *   [Comforts (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/comforts)
 *   [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 *   [JourneyMap (by techbrew)](https://www.curseforge.com/minecraft/mc-mods/journeymap)
