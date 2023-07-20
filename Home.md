@@ -1,22 +1,22 @@
 ![Image of Ark Computing's official logo over a black background, stretched across the top of the page.](https://i.imgur.com/nRug88g.png)
-# Resources
+# 📖 Resources
 
 
-## Modpack information
+## 📚 Modpack information
 
 Current modpack version: _**0.1**_
 
 Current Minecraft version(s) compatible with modpack: _**1.19.2**_
 
 
-### Developer contact
+### 🤓 Developer contact
 
 - [Create an issue on GitHub](https://github.com/Ark-Computing/ark-minecraft-modpack/issues) (_best way to get an issue fixed_)
 - [Email us](mailto:arkcomputingdev.evoke261@passmail.net)
 - [Ping @Developer on Discord](https://discord.gg/BWj9yNp6gw)
 
 
-## Server information
+## 📚 Server information
 
 
 ### Official IP Address: mc.arkcomputing.net
@@ -28,7 +28,7 @@ Current Minecraft version(s) compatible with modpack: _**1.19.2**_
 > If there is sufficient demand, we will publish the server files for this modpack.
 
 
-## Ark Computing information
+## 🖥️ Ark Computing information
 
 
 ### Who is Ark Computing?
@@ -37,7 +37,7 @@ Current Minecraft version(s) compatible with modpack: _**1.19.2**_
 
 Founded by Mark from Ark in October 2022, Mark found commercial success using his then-personal, now business, [TikTok](https://www.tiktok.com/@arkcomputing) account to promote his company. As of 2023, Mark has opened an [Ark Computing Discord server](https://discord.gg/BWj9yNp6gw), an Ark Computing Minecraft server, and regularly livestreams via his TikTok and [Kick](https://kick.com/arkcomputing) accounts.
 
-### Ark Computing links
+### 🔗 Ark Computing links
 
 - [Website](https://arkcomputing.net/)
 - [TikTok](https://www.tiktok.com/@arkcomputing)
@@ -46,10 +46,10 @@ Founded by Mark from Ark in October 2022, Mark found commercial success using hi
 
 
 
-# Contents
+# 📂 Contents
 
 
-## New around here?
+## 👶 New around here?
 
 - [I'm new to Minecraft!](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/New-to-Minecraft "Link to instructions on installing Minecraft")
 
@@ -60,10 +60,10 @@ Founded by Mark from Ark in October 2022, Mark found commercial success using hi
 - [I want a free PC!](https://arkcomputing.net/ "Link to giveaway information") (WIP)
 
 
-## Which mods are in the pack?
+## 🤔 Which mods are in the pack?
 
 
-### [Easier to navigate modlist](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Modlist "Link to navigable modlist")
+### [Easier to navigate modlist](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Modlist "Link to categorized modlist")
 
 <details>
 <summary>Full modlist</summary>
@@ -113,7 +113,7 @@ Founded by Mark from Ark in October 2022, Mark found commercial success using hi
 </details>
 
 
-## Ready to get started?
+## 🤑 Ready to get started?
 
 - [How to install the Ark Computing modpack via **CurseForge** launcher](https://github.com/Ark-Computing/ark-minecraft-modpack/wiki/Install#curseforge-launcher "Link to CurseForge installation instructions") (*recommended*)
 
